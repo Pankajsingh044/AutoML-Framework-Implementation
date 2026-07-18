@@ -6,6 +6,12 @@ multiple candidate models, compares their accuracy, and selects the
 best-performing one — demonstrated on three different datasets:
 **Diabetes**, **Iris**, and **Loan**.
 
+## Intern Details
+
+- Intern ID: **[CITS2516]**
+- Full Name: **[Pankaj Singh]**
+- Duration: **[8 Weeks]**
+  
 ## 🎯 Objective
 
 Automatically train multiple ML models on a given dataset and select
